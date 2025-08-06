@@ -1,0 +1,47 @@
+/* src/components/RightPanel/RightPanel.css */
+
+.right-panel {
+  width: 300px;
+  border-left: 1px solid #ccc;
+  padding: 10px;
+  background: #fafafa;
+}
+
+.right-tabs {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.tab {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #ddd;
+  font-weight: bold;
+}
+.right-panel {
+  width: 300px;
+  border-left: 1px solid #ccc;
+  padding: 10px;
+  overflow-y: auto;
+  background: #f9f9f9;
+}
+.tabs button {
+  margin-right: 4px;
+  padding: 6px 10px;
+  border: none;
+  background: #e0e0e0;
+  cursor: pointer;
+}
+.tabs .active {
+  background: #b0bec5;
+}
+.tab-content {
+  margin-top: 10px;
+}

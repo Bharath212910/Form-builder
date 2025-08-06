@@ -1,0 +1,52 @@
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.left-panel {
+  width: 20%;
+  background-color: #f0f0f0;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+}
+
+.center-panel {
+  flex: 1;
+  background-color: #fff;
+  padding: 10px;
+}
+
+.right-panel {
+  width: 20%;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border-left: 1px solid #ccc;
+}
+
+.tabs button,
+.subtabs button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.tabs .active,
+.subtabs .active {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.draggable-items {
+  margin-top: 10px;
+}
+
+.draggable {
+  background-color: #eee;
+  padding: 8px;
+  margin-bottom: 5px;
+  cursor: grab;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
